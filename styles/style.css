@@ -282,3 +282,28 @@ html {
         max-width: 300px;
     }
 }
+
+/* Background Colors */
+body {
+    background-color: #f5f3ff;
+}
+
+.home {
+    background-color: #f5f3ff;
+}
+
+.about {
+    background-color: #ede9fe;
+}
+
+.skills {
+    background-color: #faf9ff;
+}
+
+.contact {
+    background-color: #e9e3ff;
+}
+
+footer {
+    background-color: #2e1065;
+}
