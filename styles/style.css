@@ -178,3 +178,26 @@ nav ul li a:hover {
     color: #6d28d9;
     margin-bottom: 12px;
 }
+
+/* Contact Section */
+.contact {
+    text-align: center;
+    background-color: #eaeaea;
+}
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    margin-bottom: 12px;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
