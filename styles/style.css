@@ -201,3 +201,28 @@ footer {
     text-align: center;
     padding: 20px;
 }
+
+/* Typography and Color Improvements */
+::selection {
+    background-color: #6d28d9;
+    color: white;
+}
+
+.home-content h1,
+.about-content h2,
+.skills h2,
+.contact h2 {
+    color: #222;
+}
+
+.skill-card p {
+    color: #666;
+}
+
+section {
+    scroll-margin-top: 20px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
